@@ -1,0 +1,294 @@
+.background {
+  background-size: cover;
+  background-repeat: no-repeat;
+  height: 100vh;
+  width: 100vw;
+  position: relative;
+
+  &::before {
+    content: "";
+    display: block;
+    height: 100px;
+    width: 100%;
+    top: 0;
+    left: 0;
+    position: absolute;
+    background-image: linear-gradient(180deg, rgba(0, 0, 0, 0.1), transparent);
+  }
+}
+
+.background--content {
+  position: absolute;
+  background-color: rgba(255, 255, 255, 0.7);
+  width: 75vw;
+  height: 130px;
+  left: calc((100vw - 75vw) / 2);
+  top: 30%;
+  display: flex;
+  justify-content: space-around;
+  border-radius: 30px;
+  padding: 20px;
+}
+
+.background--content-wrapper {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.background--content-label {
+  font-size: 2.6rem;
+  font-weight: 600;
+  color: #005792;
+  display: block;
+  line-height: 3rem;
+}
+
+.item--start {
+  width: 80%;
+  height: 40px;
+  border-radius: 30px;
+  margin-top: 10px;
+  padding: 0 20px;
+  outline: none;
+  transition: all ease 0.3s;
+  color: #565656;
+  appearance: none;
+  font-size: 1.4rem;
+
+  &:hover {
+    box-shadow: 1px 1px 10px #b5b5b5;
+    cursor: pointer;
+    transition: all ease 0.3s;
+  }
+}
+
+.item--select {
+  width: 80%;
+  height: 40px;
+  border-radius: 30px;
+  margin-top: 10px;
+  padding-left: 20px;
+  outline: none;
+  border: 1px solid #767676;
+  color: #565656;
+  transition: all ease 0.3s;
+  font-size: 1.4rem;
+
+  &:hover {
+    box-shadow: 1px 1px 10px #b5b5b5;
+    cursor: pointer;
+    transition: all ease 0.3s;
+  }
+}
+
+.item--btn-submit {
+  margin-top: 30px;
+  background-color: #fdc300;
+  transition: all ease 0.3s;
+  color: #565656;
+
+  &:hover {
+    background-color: rgb(254, 224, 2);
+    transition: all ease 0.3s;
+    box-shadow: 1px 1px 5px rgb(254, 224, 2);
+  }
+}
+
+// Xem chi tiet diem den
+
+.positionEnd--detail {
+  display: flex;
+  justify-content: space-around;
+}
+
+.positionEnd--detail-wrapper {
+  display: flex;
+  flex-direction: column;
+  width: 160px;
+}
+
+.positionEnd--detail-head {
+  font-size: 2rem;
+  font-weight: 500;
+  margin-bottom: 40px;
+  padding-left: 10px;
+  width: 100%;
+}
+
+.positionEnd--detail-list {
+  list-style: none;
+  width: 100%;
+  text-align: left;
+}
+
+.positionEnd--detail-item {
+  height: 40px;
+  font-size: 1.6rem;
+  line-height: 1.8rem;
+  color: #222;
+  align-content: center;
+  padding-left: 10px;
+  border-radius: 5px;
+
+  &:hover {
+    background-color: var(--blue-color);
+    cursor: pointer;
+  }
+}
+
+//xem chi tiet thoi gian khoi hanh
+.timeGo--list {
+  list-style-type: none;
+  display: grid;
+  grid-template-columns: auto auto auto;
+}
+
+.timeGo--list-item {
+  width: 160px;
+  color: #222;
+  font-size: 1.6rem;
+  line-height: 1.8rem;
+  padding-left: 20px;
+  height: 40px;
+  align-content: center;
+  border-radius: 5px;
+
+  &:hover {
+    background-color: var(--blue-color);
+    cursor: pointer;
+  }
+}
+
+// ========= search list tour ===========
+.listTour {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+  max-height: 500px;
+  overflow-y: auto;
+  padding: 8px 12px;
+  scrollbar-width: none;
+}
+
+.listTour--item {
+  display: flex;
+  gap: 24px;
+  padding: 16px;
+  border: 1px solid #cfcfcf;
+  border-radius: 18px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+  background-color: #fff;
+  transition: transform 0.5s ease;
+
+  &:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 2px 16px rgba(0, 0, 0, 0.18);
+    // transform: scale(1.01);
+  }
+}
+
+.listTour--imageWrap {
+  width: 215px;
+  height: 215px;
+  flex-shrink: 0;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.listTour--image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.listTour--content {
+  flex: 1;
+  position: relative;
+}
+
+.listTour--title {
+  margin: 8px 0 10px;
+  font-size: 2.4rem;
+  font-weight: 700;
+  color: #005c99;
+  text-transform: uppercase;
+}
+
+.listTour--info {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+
+.listTour--labels p,
+.listTour--values p {
+  margin: 6px 0;
+  font-size: 1.8rem;
+  color: #444;
+}
+
+.listTour--labels p {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.listTour--icon {
+  color: #1db9ff;
+  font-size: 1.8rem;
+}
+
+.listTour--values {
+  text-align: right;
+  font-weight: 700;
+}
+
+.listTour--bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 14px;
+}
+
+.listTour--oldPrice {
+  font-size: 1.8rem;
+  color: #777;
+}
+
+.listTour--price {
+  margin: 8px 0 0;
+  font-size: 1.9rem;
+  color: #444;
+}
+
+.listTour--price strong {
+  font-size: 2.6rem;
+  color: red;
+}
+
+.listTour--detailBtn {
+  width: 220px;
+  height: 48px;
+  border: 1px solid white;
+  border-radius: 999px;
+  background-color: #ffc107;
+  color: #fff;
+  font-size: 1.8rem;
+  font-weight: 700;
+  transition: all 0.5s ease;
+  cursor: pointer;
+
+  &:hover {
+    background-color: white;
+    color: #ffc107;
+    border: 1px solid #ffc107;
+  }
+}
+
+.listTour--empty {
+  padding: 40px 0;
+  text-align: center;
+  font-size: 2rem;
+  color: #777;
+}

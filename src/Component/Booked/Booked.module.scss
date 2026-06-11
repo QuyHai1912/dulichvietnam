@@ -1,0 +1,407 @@
+.booked {
+  width: 100%;
+  min-height: 100vh;
+  padding: 70px 0;
+  background: linear-gradient(180deg, #eaf8ff 0%, #ffffff 100%);
+}
+
+.booked--container {
+  width: 1200px;
+  max-width: calc(100% - 40px);
+  margin: 0 auto;
+}
+
+.booked--head {
+  text-align: center;
+  margin-bottom: 36px;
+}
+
+.booked--head h2 {
+  font-size: 4rem;
+  color: #005c99;
+  margin-bottom: 12px;
+}
+
+.booked--head p {
+  font-size: 1.7rem;
+  color: #555;
+}
+
+.booked--welcome {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 24px;
+  padding: 12px 22px;
+  border-radius: 999px;
+  background-color: #fff;
+  box-shadow: 0 8px 24px rgba(0, 92, 153, 0.12);
+  font-size: 1.6rem;
+  color: #333;
+}
+
+.booked--welcome strong {
+  color: #005c99;
+}
+
+.lookup {
+  width: 760px;
+  max-width: 100%;
+  margin: 0 auto 36px;
+  padding: 32px;
+  border-radius: 24px;
+  background-color: #fff;
+  box-shadow: 0 12px 35px rgba(0, 92, 153, 0.14);
+}
+
+.lookup h3 {
+  font-size: 2.8rem;
+  color: #005c99;
+  margin-bottom: 8px;
+}
+
+.lookup p {
+  font-size: 1.5rem;
+  color: #555;
+  margin-bottom: 22px;
+}
+
+.lookup--form {
+  display: grid;
+  grid-template-columns: 1fr 1fr auto;
+  gap: 16px;
+  align-items: end;
+}
+
+.lookup--group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.lookup--group label {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #005c99;
+}
+
+.lookup--group input {
+  height: 48px;
+  padding: 0 16px;
+  border: 1.5px solid #d5d5d5;
+  border-radius: 999px;
+  outline: none;
+  font-size: 1.5rem;
+}
+
+.lookup--group input:focus {
+  border-color: #005c99;
+  box-shadow: 0 0 0 4px rgba(0, 92, 153, 0.1);
+}
+
+.lookup--form button {
+  height: 48px;
+  padding: 0 28px;
+  border: none;
+  border-radius: 999px;
+  background-color: #ffc107;
+  color: #111;
+  font-size: 1.6rem;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.lookup--form button:hover {
+  background-color: #ffb300;
+}
+
+.lookup--error {
+  margin-top: 14px !important;
+  color: #e53935 !important;
+  font-weight: 600;
+}
+
+.booked--list {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.booked--card {
+  padding: 28px;
+  border-radius: 24px;
+  background-color: #fff;
+  box-shadow: 0 12px 35px rgba(0, 92, 153, 0.12);
+}
+
+.booked--card-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 24px;
+  padding-bottom: 22px;
+  border-bottom: 1px solid #e8e8e8;
+}
+
+.booked--code {
+  display: inline-block;
+  margin-bottom: 8px;
+  padding: 6px 14px;
+  border-radius: 999px;
+  background-color: rgba(0, 92, 153, 0.1);
+  color: #005c99;
+  font-size: 1.4rem;
+  font-weight: 800;
+}
+
+.booked--card-top h3 {
+  font-size: 2.4rem;
+  color: #003f6b;
+  margin-bottom: 8px;
+}
+
+.booked--card-top p {
+  font-size: 1.5rem;
+  color: #666;
+}
+
+.booked--status {
+  flex-shrink: 0;
+  padding: 10px 18px;
+  border-radius: 999px;
+  font-size: 1.5rem;
+  font-weight: 800;
+}
+
+.status--paid {
+  background-color: rgba(0, 92, 153, 0.12);
+  color: #005c99;
+}
+
+.status--deposited {
+  background-color: rgba(255, 193, 7, 0.22);
+  color: #9a6b00;
+}
+
+.booked--info {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+  margin: 24px 0;
+}
+
+.booked--info div {
+  padding: 16px;
+  border-radius: 16px;
+  background-color: #f6fbff;
+}
+
+.booked--info span {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 1.4rem;
+  color: #666;
+}
+
+.booked--info strong {
+  font-size: 1.6rem;
+  color: #005c99;
+}
+
+.booked--request-status {
+  margin-bottom: 20px;
+  padding: 12px 16px;
+  border-radius: 14px;
+  background-color: rgba(255, 193, 7, 0.18);
+  color: #9a6b00;
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.booked--actions {
+  display: flex;
+  gap: 14px;
+}
+
+.booked--actions button {
+  height: 44px;
+  padding: 0 22px;
+  border: none;
+  border-radius: 999px;
+  background-color: #005c99;
+  color: #fff;
+  font-size: 1.5rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.booked--actions button:hover {
+  background-color: #004b7d;
+}
+
+.booked--actions button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.booked--cancel-btn {
+  background-color: #e53935 !important;
+}
+
+.booked--cancel-btn:hover {
+  background-color: #c62828 !important;
+}
+
+.booked--empty {
+  padding: 50px;
+  border-radius: 24px;
+  background-color: #fff;
+  text-align: center;
+  color: #666;
+  font-size: 1.8rem;
+  box-shadow: 0 12px 35px rgba(0, 92, 153, 0.1);
+}
+
+.modal {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  background-color: rgba(0, 0, 0, 0.55);
+}
+
+.modal--content {
+  position: relative;
+  width: 560px;
+  max-width: 100%;
+  padding: 36px;
+  border-radius: 24px;
+  background-color: #fff;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.25);
+}
+
+.modal--content h2 {
+  margin-bottom: 24px;
+  font-size: 2.8rem;
+  color: #005c99;
+  text-align: center;
+}
+
+.modal--close {
+  position: absolute;
+  top: 14px;
+  right: 18px;
+  border: none;
+  background-color: transparent;
+  font-size: 3rem;
+  color: #005c99;
+  cursor: pointer;
+}
+
+.modal--info {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.modal--info p {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #eee;
+  font-size: 1.5rem;
+}
+
+.modal--info span {
+  color: #666;
+}
+
+.modal--info strong {
+  color: #003f6b;
+  text-align: right;
+}
+
+.edit--form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.edit--group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.edit--group label {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #005c99;
+}
+
+.edit--group input,
+.edit--group textarea {
+  padding: 14px 16px;
+  border: 1.5px solid #d5d5d5;
+  border-radius: 16px;
+  outline: none;
+  font-size: 1.5rem;
+  font-family: inherit;
+}
+
+.edit--group input:focus,
+.edit--group textarea:focus {
+  border-color: #005c99;
+  box-shadow: 0 0 0 4px rgba(0, 92, 153, 0.1);
+}
+
+.edit--form button {
+  height: 50px;
+  border: none;
+  border-radius: 999px;
+  background-color: #ffc107;
+  color: #111;
+  font-size: 1.7rem;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.edit--form button:hover {
+  background-color: #ffb300;
+}
+
+@media (max-width: 900px) {
+  .lookup--form {
+    grid-template-columns: 1fr;
+  }
+
+  .booked--info {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .booked--card-top {
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 600px) {
+  .booked--head h2 {
+    font-size: 3rem;
+  }
+
+  .booked--info {
+    grid-template-columns: 1fr;
+  }
+
+  .booked--actions {
+    flex-direction: column;
+  }
+
+  .booked--actions button {
+    width: 100%;
+  }
+}

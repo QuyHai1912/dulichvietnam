@@ -1,0 +1,38 @@
+.airLine {
+  width: 100%;
+  background-color: white;
+  padding: 60px 0;
+}
+
+.airLine--content {
+  width: 1310px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+
+  h2 {
+    font-size: 3rem;
+    text-align: center;
+    font-weight: 500;
+    margin-bottom: 40px;
+  }
+
+  ul {
+    list-style: none;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 24px;
+
+    li {
+      height: 200px;
+      text-align: center;
+      align-content: center;
+      margin-bottom: 24px;
+      border-radius: 10px;
+      box-shadow: 0 6px 12px #c6c6c6;
+      img {
+        width: 50%;
+      }
+    }
+  }
+}

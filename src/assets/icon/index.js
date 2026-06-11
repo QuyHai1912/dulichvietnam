@@ -1,0 +1,56 @@
+import {
+  faPhoneVolume,
+  faSearch,
+  faUpDown,
+  faBarcode,
+  faLocationDot,
+  faClock,
+  faAngleLeft,
+  faAngleRight,
+  faAward,
+  faStairs,
+  faLightbulb,
+  faThumbsUp,
+  faShieldHalved,
+  faHandHoldingDollar,
+  faUsers,
+  faCalendarDays,
+  faUser,
+  faMessage,
+} from "@fortawesome/free-solid-svg-icons";
+
+import {
+  faFacebook,
+  faGithub,
+  faInstagram,
+  faYoutube,
+  faTiktok,
+} from "@fortawesome/free-brands-svg-icons";
+
+const icons = {
+  phone: faPhoneVolume,
+  facebook: faFacebook,
+  instagram: faInstagram,
+  youtube: faYoutube,
+  tiktok: faTiktok,
+  github: faGithub,
+  search: faSearch,
+  down: faUpDown,
+  code: faBarcode,
+  location: faLocationDot,
+  clock: faClock,
+  btnLeft: faAngleLeft,
+  btnRight: faAngleRight,
+  award: faAward,
+  stair: faStairs,
+  lightbulb: faLightbulb,
+  thumsUp: faThumbsUp,
+  shield: faShieldHalved,
+  handHoldingDollar: faHandHoldingDollar,
+  team: faUsers,
+  idea: faCalendarDays,
+  user: faUser,
+  message: faMessage,
+};
+
+export default icons;

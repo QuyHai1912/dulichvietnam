@@ -1,0 +1,101 @@
+.overview {
+  background-image: linear-gradient(rgba(255, 255, 255, 0.349)),
+    url("../../../assets/image/bgmice.png");
+  background-position: center;
+}
+
+.overview--wrapper {
+  width: 1310px;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 80px 60px;
+  gap: 60px;
+}
+
+.overview--content {
+  flex: 1;
+  max-width: 600px;
+
+  .overview--heading {
+    font-family: "Great Vibes", cursive;
+    font-size: 3rem;
+    font-weight: 400;
+    margin-bottom: 20px;
+    color: #0a0a0a;
+  }
+
+  .overview--text {
+    font-size: 1.6rem;
+    line-height: 1.8;
+    color: #333;
+    margin-bottom: 20px;
+  }
+
+  .overview--list {
+    list-style-type: disc;
+    padding-left: 20px;
+    color: #333;
+
+    li {
+      margin-bottom: 12px;
+      font-size: 1.3rem;
+      line-height: 1.6;
+    }
+  }
+}
+
+.overview--images {
+  position: relative;
+  flex: 1;
+  max-width: 600px;
+  height: 400px;
+
+  .overview--image {
+    position: absolute;
+    border-radius: 12px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+    object-fit: cover;
+    width: 40%;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+
+    &:hover {
+      transform: translateY(-5px) scale(1.05);
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+    }
+  }
+
+  .image--top {
+    top: 00px;
+    right: 100px;
+    z-index: 1;
+    width: 60%;
+  }
+
+  .image--middle {
+    top: 170px;
+    right: 350px;
+    z-index: 2;
+    width: 40%;
+  }
+
+  .image--bottom {
+    top: 200px;
+    right: 40px;
+    z-index: 3;
+    width: 40%;
+  }
+
+  @media (max-width: 1024px) {
+    height: 300px;
+
+    .overview--image {
+      width: 70%;
+      position: relative;
+      top: auto;
+      right: auto;
+      margin-bottom: 20px;
+    }
+  }
+}

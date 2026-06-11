@@ -1,0 +1,112 @@
+.reviewTour {
+  width: 100%;
+  margin-bottom: 50px;
+}
+
+.reviewTour--content {
+  display: flex;
+  flex-direction: column;
+  width: 1310px;
+  margin: auto;
+  position: relative;
+}
+
+.reviewTour--head {
+  margin-top: 100px;
+  text-align: center;
+  margin-bottom: 10px;
+  font-size: 4rem;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+}
+
+.reviewTour--title {
+  text-align: center;
+  font-size: 1.8rem;
+  line-height: 2.8rem;
+  color: #666666;
+  margin-bottom: 50px;
+}
+
+.reviewTour--list-images {
+  display: grid;
+  position: relative;
+  width: 100%;
+  height: 100wh;
+  grid-template-columns: repeat(4, 1fr);
+  grid-template-rows: repeat(4, 150px);
+  grid-template-areas:
+    "aa aa bb cc"
+    "aa aa bb cc"
+    "dd ff ee ee"
+    "dd ff ee ee";
+}
+
+.reviewTour--wrapper-image {
+  position: relative;
+  overflow: hidden;
+
+  &:hover {
+    cursor: pointer;
+    .reviewTour--image {
+      transform: scale(1.05);
+    }
+  }
+}
+
+.reviewTour--image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  transition: transform 0.5s ease;
+}
+
+.reviewTour--image-name {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  font-weight: bold;
+  transform: translate(-50%, -50%);
+  font-size: 3rem;
+  color: rgb(255, 255, 255);
+  z-index: 2;
+}
+
+.reviewTour--list-bg {
+  position: absolute;
+  background-color: rgba(0, 0, 0, 0.15);
+  top: 0;
+  left: 0;
+  bottom: 0;
+  right: 0;
+  height: 100%;
+  width: 100%;
+  z-index: 1;
+}
+
+// ========Render Image ===============
+.renderImage--content {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+}
+
+.renderImage--content-img {
+  width: 1000px;
+  height: 525px;
+  object-fit: cover;
+}
+
+.renderImage--btn-left {
+  position: absolute;
+  top: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.renderImage--btn-right {
+  position: absolute;
+  top: 50%;
+  right: 0;
+  transform: translate(50%, -50%);
+}

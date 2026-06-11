@@ -1,0 +1,130 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,400;0,500;0,600;0,700;1,300;1,400&display=swap");
+
+:root {
+  --blue-color: #005792;
+  --white-color: #fff;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 62.5%;
+  font-family: system-ui, sans-serif;
+}
+
+.global--button {
+  height: 50px;
+  border: none;
+  padding: 0 55px;
+  border-radius: 30px;
+  cursor: pointer;
+  font-size: 2rem;
+  font-weight: bold;
+}
+
+//=============== Overlay ============
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: all ease 0.5s;
+  animation: fadeIn 0.3s ease;
+  z-index: 999;
+}
+
+.wrapper--detail {
+  background-color: white;
+  padding: 40px 60px;
+  display: flex;
+  flex-direction: column;
+  border-radius: 30px;
+  animation: zoomIn 0.3s ease;
+}
+
+.detail--heading {
+  font-size: 3rem;
+  color: var(--blue-color);
+  font-weight: 600;
+  text-align: center;
+  width: 100%;
+  margin-bottom: 50px;
+}
+// =====================Btn-page========
+.btn--page {
+  height: 50px;
+  width: 50px;
+  text-align: center;
+  align-items: center;
+  border-radius: 50%;
+  background-color: rgba(255, 255, 255, 0.4);
+  border: none;
+  transition: transform 0.5s ease;
+}
+
+.btn--page:hover {
+  cursor: pointer;
+  background-color: rgba(255, 255, 255, 0.6);
+  box-shadow: 0 0 5px rgba(255, 255, 255, 0.6);
+}
+
+// ==========Grid layout Review Tour =============
+.reviewTour--wrapper-image0 {
+  grid-area: aa;
+}
+.reviewTour--wrapper-image1 {
+  grid-area: bb;
+}
+.reviewTour--wrapper-image2 {
+  grid-area: cc;
+}
+.reviewTour--wrapper-image3 {
+  grid-area: dd;
+}
+.reviewTour--wrapper-image4 {
+  grid-area: ff;
+}
+.reviewTour--wrapper-image5 {
+  grid-area: ee;
+}
+// =================
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes zoomIn {
+  0% {
+    transform: scale(0.5);
+  }
+
+  75% {
+    transform: scale(1.05);
+  }
+
+  100% {
+    transform: scale(1);
+  }
+}
+
+@keyframes fadeOut {
+  from {
+    opacity: 1;
+  }
+
+  to {
+    opacity: 0;
+  }
+}
