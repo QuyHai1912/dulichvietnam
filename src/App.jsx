@@ -12,6 +12,10 @@ import Introduce from "./Component/Introduce";
 import Reflect from "./Component/Reflect";
 import Booked from "./Component/Booked";
 import User from "./Component/User";
+import Details from "./Component/Details";
+import Infor from "./Component/Booking/Infor";
+import Pay from "./Component/Booking/Pay";
+import Complete from "./Component/Booking/Complete";
 
 function App() {
   return (
@@ -27,6 +31,13 @@ function App() {
             <Route path="/contact" element={<Reflect />} />
             <Route path="/booked" element={<Booked />} />
             <Route path="/user" element={<User />} />
+            <Route path="/detail" element={<Details />} />
+
+            <Route path="/booking">
+              <Route path="infor" element={<Infor />} />
+              <Route path="pay" element={<Pay />} />
+              <Route path="complete" element={<Complete />} />
+            </Route>
           </Routes>
         </Main>
 

@@ -95,6 +95,11 @@ html {
 }
 // =================
 
+.activeMonth {
+  color: white;
+  background-color: #005792;
+}
+
 @keyframes fadeIn {
   from {
     opacity: 0;

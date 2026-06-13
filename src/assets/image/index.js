@@ -35,8 +35,12 @@ import intro5 from "./intro5.png";
 import intro7 from "./intro7.png";
 import intro8 from "./intro8.png";
 import contact from "./contact.jpg";
+import avatar from "./avatar.jpg";
+import qrCode from "./qrCode.jpg";
 
 const imgs = {
+  avatar,
+  qrCode,
   logo,
   history,
   bg1,

@@ -17,6 +17,10 @@ import {
   faCalendarDays,
   faUser,
   faMessage,
+  faTruckPlane,
+  faCircleCheck,
+  faCircleXmark,
+  faPlaneArrival,
 } from "@fortawesome/free-solid-svg-icons";
 
 import {
@@ -51,6 +55,10 @@ const icons = {
   idea: faCalendarDays,
   user: faUser,
   message: faMessage,
+  plane: faTruckPlane,
+  planeArrival: faPlaneArrival,
+  check: faCircleCheck,
+  wrong: faCircleXmark,
 };
 
 export default icons;

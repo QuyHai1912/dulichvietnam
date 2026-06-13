@@ -6,6 +6,7 @@ import LayoutSeeDetail from "../../LayoutSeeDetail";
 import { useState } from "react";
 import { Value } from "sass";
 import featuredTours from "../../../Data/hotTour";
+import { NavLink } from "react-router-dom";
 
 const cls = classNames.bind(Style);
 
@@ -295,9 +296,11 @@ function Background() {
                           </p>
                         </div>
 
-                        <button className={cls("listTour--detailBtn")}>
-                          XEM CHI TIẾT
-                        </button>
+                        <NavLink to="/detail">
+                          <button className={cls("listTour--detailBtn")}>
+                            XEM CHI TIẾT
+                          </button>
+                        </NavLink>
                       </div>
                     </div>
                   </div>
